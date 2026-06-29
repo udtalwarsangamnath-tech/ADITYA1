@@ -21,7 +21,7 @@ export default function Dashboard({ students, feedbacks }) {
     <div className="animate-fade-in">
       <div style={{ marginBottom: '2rem' }}>
         <h1 style={{ fontSize: '2rem', fontWeight: 800, letterSpacing: '-0.5px', marginBottom: '0.25rem' }}>
-          Welcome back, Admin
+          Welcome back, Sangamnath
         </h1>
         <p style={{ color: 'var(--text-muted)', fontSize: '0.95rem' }}>
           Here is a real-time overview of the student performance, attendance, and feedback.
